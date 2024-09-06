@@ -53,7 +53,7 @@
 #include "engine/engine_core_constraint.h"
 #include "engine/engine_util_misc.h"
 #include "user/user_resource.h"
-#include "user/user_vfs.h"
+#include <mujoco/user/user_vfs.h>
 
 namespace {
 namespace mju = ::mujoco::util;
